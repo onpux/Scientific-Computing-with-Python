@@ -84,3 +84,32 @@ footer {
     padding: 12px 4px 8px 4px;
   }
 }
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 420px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+.container,
+.project {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.project {
+  overflow-x: auto;
+}
+
+th,
+td {
+  border: 1px solid #47635b;
+  padding: 6px 8px;
+  text-align: left;
+}

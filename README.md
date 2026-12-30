@@ -1,17 +1,25 @@
 # Scientific Computing with Python
 
-This project introduces the fundamentals of scientific computing using Python. It is designed for educational purposes, focusing on basic Python syntax, mathematical operations, and the creation of functions, classes, and scripts.
+## Problem
+Show scientific calculations and simulations with local, keyboard-accessible
+visualizations and no mutable CDN or remote CSV dependency.
 
-## Capabilities
-- Basic Python syntax
-- Mathematical operations and use of standard modules
-- Creation of functions, classes, and scripts
+## Technical decisions
+- D3 7.9.0 is vendored locally; see `vendor/THIRD_PARTY_NOTICES.md`.
+- Synthetic scientific data is loaded once and reused; see `DATA_SOURCES.md`.
+- The free-fall and oscillator curves are labeled as simulations.
+- D3 uses `.text()` and `.attr()` without `.html()` or `.style()`.
+- HTML tables provide equivalent data for assistive and keyboard users.
 
-## Suggested Projects
-- **Scientific Unit Converter**: Convert between scientific units such as moles, Joules, Pascals, and more.
-- **Basic Free Fall or Motion Simulator (MRU/MRUV)**: Simulate free fall or uniform/accelerated motion using Python scripts.
-- **Console-Based Text Game**: Create a simple text-based game, such as riddles or maze navigation, playable in the console.
+## Limitations
+- Iris is not bundled because a verified canonical license/source could not be
+  confirmed in this session.
+- Unit conversion and the simulations are educational demonstrations, not
+  validated scientific computation software.
 
----
+## Verification
 
-Perfect for learning, teaching, and demonstrating the basics of scientific computing with Python. You can adapt and expand these projects to fit your own learning goals and interests.
+```bash
+python3 -m unittest discover -s tests -v
+node --check scientific_visualizations.js
+```
