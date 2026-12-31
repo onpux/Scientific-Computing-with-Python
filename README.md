@@ -23,3 +23,7 @@ visualizations and no mutable CDN or remote CSV dependency.
 python3 -m unittest discover -s tests -v
 node --check scientific_visualizations.js
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
